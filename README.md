@@ -6,8 +6,8 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
 ![DaisyUI](https://img.shields.io/badge/DaisyUI-v5-5A0EF8)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16_Alpine-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16_Alpine-4169E1?logo=postgresql&logoColor=white)
 
 **BekalKampus** adalah aplikasi web *full-stack* untuk berbagi informasi akademik, beasiswa, dan kompetisi mahasiswa. Proyek ini dibuat sebagai **technical test Programmer untuk PT. Garuda Cyber Indonesia**.
 
