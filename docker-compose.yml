@@ -1,0 +1,54 @@
+﻿services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: garuda_cyber
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: secret
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d garuda_cyber"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  laravel:
+    build:
+      context: ./laravel
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      APP_NAME: BekalKampus
+      APP_ENV: local
+      APP_DEBUG: "true"
+      APP_URL: http://localhost:8000
+      DB_CONNECTION: pgsql
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_DATABASE: garuda_cyber
+      DB_USERNAME: postgres
+      DB_PASSWORD: secret
+      FRONTEND_URL: http://localhost:3000
+    ports:
+      - "8000:8000"
+
+  nextjs:
+    build:
+      context: ./nextjs
+    restart: unless-stopped
+    depends_on:
+      - laravel
+    environment:
+      API_INTERNAL_URL: http://laravel:8000/api
+      NEXT_PUBLIC_API_URL: http://localhost:8000/api
+    ports:
+      - "3000:3000"
+
+volumes:
+  pgdata:
