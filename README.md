@@ -2,7 +2,7 @@
 
 ![Laravel](https://img.shields.io/badge/Laravel-11%2F12-FF2D20?logo=laravel&logoColor=white)
 ![Sanctum](https://img.shields.io/badge/Auth-Laravel_Sanctum-FF2D20)
-![Next.js](https://img.shields.io/badge/Next.js-App_Router-000000?logo=nextdotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-App_Router-0284C7?logo=nextdotjs&logoColor=white&labelColor=1E293B)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
 ![DaisyUI](https://img.shields.io/badge/DaisyUI-v5-5A0EF8)
