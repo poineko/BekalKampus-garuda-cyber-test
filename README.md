@@ -237,7 +237,9 @@ npm run dev                   # http://localhost:3000
 | **Email** | `demo@example.com` |
 | **Password** | `password123` |
 
-Akun ini dibuat oleh seeder (langkah 3 pada bagian 6.1) beserta 15 post awal untuk memperlihatkan pagination.
+Akun ini dibuat otomatis saat menjalankan seeder (langkah 3 pada bagian 6.1) beserta **21 post awal** (15 catatan informasi kampus + 6 kurasi informasi beasiswa & lomba aktif lengkap dengan tautan rujukan) untuk memperlihatkan fitur daftar informasi dan pagination.
+
+> **Catatan Login Pertama Kali:** Jika browser (Google Chrome / Edge) menampilkan popup peringatan *"Change your password"* karena kredensial demo menggunakan password umum (`password123`), cukup klik **OK** untuk menutup popup dan ulangi proses login satu kali lagi. Alternatifnya, juga dapat mendaftarkan akun baru secara mandiri melalui halaman `/register`.
 
 ---
 
